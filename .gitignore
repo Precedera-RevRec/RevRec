@@ -1,0 +1,8 @@
+node_modules/
+out/
+dist/
+*.log
+.env
+.env.*
+!.env.example
+/scratch/
