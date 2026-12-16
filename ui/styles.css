@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-navy-50: #eef2f9;
+  --color-navy-100: #d9e1f0;
+  --color-navy-600: #2c4a85;
+  --color-navy-700: #243e70;
+  --color-navy-800: #1f3864;
+  --color-navy-900: #172a4b;
+  --font-sans: 'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  @apply bg-slate-50 text-slate-800 antialiased;
+}
+:focus-visible {
+  @apply outline-2 outline-offset-2 outline-navy-600;
+}
