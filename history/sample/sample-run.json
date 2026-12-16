@@ -1,0 +1,1065 @@
+{
+  "version": 1,
+  "id": "sample-northwind",
+  "workflowId": "contract-review",
+  "title": "Sample: Northwind Analytics (fictional)",
+  "createdAt": "2026-12-21T00:00:00.000Z",
+  "updatedAt": "2026-12-21T00:00:00.000Z",
+  "status": "completed",
+  "sample": true,
+  "inputs": {
+    "documents": [
+      {
+        "name": "Northwind_MSA.pdf",
+        "kind": "pdf",
+        "text": "SAMPLE - FICTIONAL CONTRACT FOR DEMONSTRATION ONLY. All names and figures are invented.\nMASTER SUBSCRIPTION AGREEMENT\nThis Master Subscription Agreement (the “Agreement”) is entered into as of December 15, 2026\nbetween Bluegill Software, Inc., a Delaware corporation (“Bluegill”), and Northwind\nAnalytics, Inc., a Colorado corporation (“Customer”).\n1. Definitions\n1.1 “Subscription Services” means the hosted analytics platform made available by Bluegill\nover the internet, as described in an Order Form.\n1.2 “Order Form” means an ordering document executed by both parties that references this\nAgreement.\n2. Subscription Services\n2.1 Access. Subject to this Agreement, Bluegill grants Customer a non-exclusive, non-\ntransferable right to access and use the Subscription Services during the subscription term\nstated in the applicable Order Form. Customer does not receive a license to install or run\nthe software on its own systems.\n2.2 Hosting. Bluegill hosts and oper-\nates the Subscription Services and remains responsible\nfor the environment, security and availability of the platform.\n2.3 Updates. Bluegill will provide standard updates and bug fixes to the Subscription\nServices as part of the Subscription Services at no additional charge.\n3. Fees and Payment\n\n3.1 Customer will pay the fees stated in each Order Form. Unless an Order Form states\notherwise, invoices are due net thirty (30) days from the invoice date.\n3.2 Fees are non-refundable except as expressly stated in this Agreement.\n11. Term and Termination\n11.1 This Agreement continues until all Order Forms have expired or been terminated.\n11.2 Either party may terminate this Agreement or an Order Form for material breach that\nremains uncured thirty (30) days after written notice. Neither party may terminate for\nconvenience.\n11.3 On termination by Customer for Bluegill's uncured material breach, Bluegill will refund\nany prepaid fees for the remainder of the subscription term.\n12. General\n12.1 This Agreement and each Order Form constitute the entire agreement between the parties\nfor the Subscription Services.\nIN WITNESS WHEREOF, the parties have executed this Agreement as of December 15, 2026.\nBluegill Software, Inc.: /s/ Dana Ortiz, Chief Revenue Officer. Northwind Analytics, Inc.:\n/s/ Sam Lee, Chief Financial Officer.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 1268,
+            "label": "p. 1"
+          },
+          {
+            "start": 1268,
+            "end": 2304,
+            "label": "p. 2"
+          }
+        ]
+      },
+      {
+        "name": "Northwind_Order_Form_1.pdf",
+        "kind": "pdf",
+        "text": "SAMPLE - FICTIONAL CONTRACT FOR DEMONSTRATION ONLY. All names and figures are invented.\nORDER FORM #1\nThis Order Form #1 is entered into on December 18, 2026 under the Master Subscription\nAgreement dated December 15, 2026 between Bluegill Software, Inc. and Northwind Analytics,\nInc. Contract reference: NWA-2026-014.\n1. Subscription\n1.1 Subscription Services: Bluegill Analytics Platform, Enterprise edition, for up to 250\nnamed users.\n1.2 Subscription term: twenty-four (24) months beginning on the effective date of January 1,\n2027 and ending on December 31, 2028. Bluegill will provision access credentials on or\nbefore the effective date.\n1.3 Premium support: 24x7 support with a named customer success manager for the subscription\nterm, included in the subscription fee.\n2. Price List Reference\n2.1 Bluegill's current list price for the Enterprise edition is $150,000 per contract year,\nincluding premium support. The subscription fee below reflects a 20% discount from list\nprice for the initial term.\n\n3. Fees\n3.1 Subscription fee: $120,000 per contract year, billed annually in advance on January 1 of\neach contract year, net 30.\n3.2 Usage overage: $0.10 per API call above 5 million calls in a calendar month, billed\nmonthly in arrears.\n4. Renewal Option\n4.1 Customer may renew the Subscription Services for one additional twelve (12) month term\nat a price 35% below Bluegill's then-current list price by giving written notice no later\nthan November 30, 2028. If Customer does not give notice, this option expires on December\n31, 2028.\n5. Signatures\nAccepted and agreed on December 18, 2026. Bluegill Software, Inc.: /s/ Dana Ortiz. Northwind\nAnalytics, Inc.: /s/ Sam Lee.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 1010,
+            "label": "p. 1"
+          },
+          {
+            "start": 1010,
+            "end": 1684,
+            "label": "p. 2"
+          }
+        ]
+      },
+      {
+        "name": "Northwind_Implementation_SOW.docx",
+        "kind": "docx",
+        "text": "SAMPLE - FICTIONAL CONTRACT FOR DEMONSTRATION ONLY. All names and figures are invented.\n\nSTATEMENT OF WORK - IMPLEMENTATION SERVICES\n\nThis Statement of Work is entered into on December 18, 2026 under the Master Subscription Agreement dated December 15, 2026 between Bluegill Software, Inc. and Northwind Analytics, Inc., and is priced together with Order Form #1.\n\n1. Purpose\n\n1.1 Bluegill will implement the Subscription Services for Customer as described below.\n\n2. Third-Party Partners\n\n2.1 Customer may instead engage one of Bluegill's certified implementation partners listed at Schedule A to perform comparable configuration services.\n\n3. Services and Deliverables\n\n3.1 Data migration of up to five years of Customer's historical sales data into the Subscription Services.\n\n3.2 Configuration of dashboards, user roles and data connectors in Customer's tenant of the Subscription Services.\n\n3.3 Implementation services do not modify the underlying software code of the Subscription Services, and Customer may use the Subscription Services before the implementation is complete.\n\n3.4 Training: two on-site training sessions for up to twenty Customer users each, delivered on dates the parties agree.\n\n4. Schedule\n\n4.1 Implementation will begin with a kickoff meeting in the first week of January 2027 and is scheduled for completion by March 31, 2027. Bluegill estimates the implementation will require 240 hours.\n\n4.2 Training sessions are planned for February 15, 2027 and February 16, 2027.\n\n5. Fees\n\n5.1 Implementation fee: $30,000, fixed, billed monthly as the services are performed in proportion to hours incurred.\n\n5.2 Training fee: $5,000 for the two sessions, billed on completion of the second session.\n\n5.3 If Customer terminates this Statement of Work before completion, Customer will pay Bluegill for hours performed through the termination date at Bluegill's standard rates plus a reasonable margin.\n\nSigned December 18, 2026. Bluegill Software, Inc.: /s/ Dana Ortiz. Northwind Analytics, Inc.: /s/ Sam Lee.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 89,
+            "label": "Opening text"
+          },
+          {
+            "start": 89,
+            "end": 134,
+            "label": "STATEMENT OF WORK - IMPLEMENTATION SERVICES"
+          },
+          {
+            "start": 134,
+            "end": 365,
+            "label": "STATEMENT OF WORK - IMPLEMENTATION SERVICES"
+          },
+          {
+            "start": 365,
+            "end": 377,
+            "label": "1. Purpose"
+          },
+          {
+            "start": 377,
+            "end": 465,
+            "label": "1. Purpose, 1.1"
+          },
+          {
+            "start": 465,
+            "end": 490,
+            "label": "2. Third-Party Partners"
+          },
+          {
+            "start": 490,
+            "end": 642,
+            "label": "2. Third-Party Partners, 2.1"
+          },
+          {
+            "start": 642,
+            "end": 672,
+            "label": "3. Services and Deliverables"
+          },
+          {
+            "start": 672,
+            "end": 780,
+            "label": "3. Services and Deliverables, 3.1"
+          },
+          {
+            "start": 780,
+            "end": 896,
+            "label": "3. Services and Deliverables, 3.2"
+          },
+          {
+            "start": 896,
+            "end": 1084,
+            "label": "3. Services and Deliverables, 3.3"
+          },
+          {
+            "start": 1084,
+            "end": 1205,
+            "label": "3. Services and Deliverables, 3.4"
+          },
+          {
+            "start": 1205,
+            "end": 1218,
+            "label": "4. Schedule"
+          },
+          {
+            "start": 1218,
+            "end": 1419,
+            "label": "4. Schedule, 4.1"
+          },
+          {
+            "start": 1419,
+            "end": 1499,
+            "label": "4. Schedule, 4.2"
+          },
+          {
+            "start": 1499,
+            "end": 1508,
+            "label": "5. Fees"
+          },
+          {
+            "start": 1508,
+            "end": 1627,
+            "label": "5. Fees, 5.1"
+          },
+          {
+            "start": 1627,
+            "end": 1719,
+            "label": "5. Fees, 5.2"
+          },
+          {
+            "start": 1719,
+            "end": 1920,
+            "label": "5. Fees, 5.3"
+          },
+          {
+            "start": 1920,
+            "end": 2028,
+            "label": "5. Fees, 5.3"
+          }
+        ]
+      }
+    ],
+    "fields": {
+      "user_facts": "",
+      "current_date": "2026-12-21"
+    }
+  },
+  "providers": {
+    "analyze": {
+      "providerId": "sample",
+      "providerLabel": "Sample (no model)",
+      "model": "none"
+    },
+    "review": {
+      "providerId": "sample",
+      "providerLabel": "Sample (no model)",
+      "model": "none"
+    }
+  },
+  "guidanceEnabled": false,
+  "steps": {},
+  "final": {
+    "schema_version": "2.0",
+    "analysis": {
+      "schema_version": "2.0",
+      "contract": {
+        "vendor": "Bluegill Software, Inc.",
+        "customer": "Northwind Analytics, Inc.",
+        "arrangement_id": "NWA-2026-014",
+        "documents": [
+          {
+            "name": "Northwind_MSA.pdf",
+            "date": "2026-12-15",
+            "executed_evidence": "Signed by both parties on December 15, 2026 (signature block)"
+          },
+          {
+            "name": "Northwind_Order_Form_1.pdf",
+            "date": "2026-12-18",
+            "executed_evidence": "Signed by both parties on December 18, 2026 (§5)"
+          },
+          {
+            "name": "Northwind_Implementation_SOW.docx",
+            "date": "2026-12-18",
+            "executed_evidence": "Signed by both parties on December 18, 2026 (signature line)"
+          }
+        ],
+        "effective_date": "2027-01-01",
+        "stated_term": "24 months (1/1/2027 – 12/31/2028)",
+        "enforceable_term": "24 months (1/1/2027 – 12/31/2028), the same as the stated term: neither party may terminate for convenience, only for uncured material breach (MSA §11.2). The renewal is a customer option (Order Form §4.1), not part of the enforceable term.",
+        "renewal_terms": "Customer option to renew for 12 months at 35% below then-current list price, by notice no later than 11/30/2028; option expires 12/31/2028 (Order Form §4.1)",
+        "termination_terms": "Either party for material breach uncured 30 days after notice; no termination for convenience (MSA §11.2). SOW: customer pays for hours performed plus a reasonable margin if it terminates early (SOW §5.3)",
+        "payment_terms": "Subscription billed annually in advance on January 1, net 30; overage billed monthly in arrears; implementation billed monthly as performed; training billed on completion",
+        "run_date": "2026-12-21"
+      },
+      "scope": {
+        "conclusion": "Within ASC 606",
+        "status": "Supported",
+        "customer_basis": "Northwind contracts with Bluegill to obtain hosted platform access, support and services that are outputs of Bluegill's ordinary activities in exchange for consideration (MSA §2; Order Form §1, §3) (606-10-15-3)",
+        "basis": "No scope exception in 606-10-15-2 applies. Northwind receives a right to access the hosted service, not a right to control any identified hardware, so there is no lease (MSA §2.1, §2.2); there is no collaboration, financial instrument, guarantee or nonmonetary exchange in the bundle.",
+        "other_guidance": [],
+        "assumption_ref": null
+      },
+      "step1": {
+        "criteria": [
+          {
+            "id": "a",
+            "label": "Parties approved and are committed to perform",
+            "conclusion": "Met",
+            "status": "Supported",
+            "evidence": "MSA executed by both parties 12/15/2026; Order Form #1 and SOW executed 12/18/2026",
+            "precedera_note": "",
+            "assumption_ref": null
+          },
+          {
+            "id": "b",
+            "label": "Each party's rights are identifiable",
+            "conclusion": "Met",
+            "status": "Supported",
+            "evidence": "MSA §2.1 (access rights); Order Form §1; SOW §3 (deliverables)",
+            "precedera_note": "",
+            "assumption_ref": null
+          },
+          {
+            "id": "c",
+            "label": "Payment terms are identifiable",
+            "conclusion": "Met",
+            "status": "Supported",
+            "evidence": "MSA §3.1; Order Form §3; SOW §5",
+            "precedera_note": "",
+            "assumption_ref": null
+          },
+          {
+            "id": "d",
+            "label": "Commercial substance",
+            "conclusion": "Met",
+            "status": "Supported",
+            "evidence": "Cash consideration for hosted services and implementation; no non-monetary exchange",
+            "precedera_note": "",
+            "assumption_ref": null
+          },
+          {
+            "id": "e",
+            "label": "Collection of substantially all consideration is probable",
+            "conclusion": "Met",
+            "status": "Conditional",
+            "evidence": "No credit information in the bundle; concluded on the absence of contrary indicators",
+            "precedera_note": "Standard net 30 terms; nothing in the bundle cuts against collectibility.",
+            "assumption_ref": "A1"
+          }
+        ],
+        "combination": {
+          "conclusion": "Combined",
+          "status": "Supported",
+          "evidence": "MSA, Order Form #1 and SOW executed within three days with the same customer; SOW preamble states it is priced together with Order Form #1 (606-10-25-9(a))",
+          "precedera_note": "Treated as one contract."
+        },
+        "modification": {
+          "present": false,
+          "status": "Not applicable",
+          "evidence": "No amendments or change orders in the bundle",
+          "precedera_note": ""
+        }
+      },
+      "promises": [
+        {
+          "ref": "P1",
+          "description": "Hosted analytics platform — access for 24 months",
+          "source": "Order Form §1.1–1.2; MSA §2.1–2.2",
+          "capable_of_distinct": "Yes",
+          "capable_basis": "Customer can benefit from platform access on its own (606-10-25-20)",
+          "distinct_in_context": "Yes",
+          "context_basis": "Not an input to a combined output; not significantly modified by other promises; not highly interdependent with the services (606-10-25-21)",
+          "immaterial_in_context": false,
+          "po_ref": 1,
+          "not_in_po_reason": null
+        },
+        {
+          "ref": "P2",
+          "description": "Premium support (24x7, named customer success manager) for the subscription term",
+          "source": "Order Form §1.3",
+          "capable_of_distinct": "Yes",
+          "capable_basis": "Support could be sold separately",
+          "distinct_in_context": "Yes",
+          "context_basis": "Support does not modify or integrate with the platform; it is a separate stand-ready service the customer receives alongside access. That it is coterminous with access and recognized on the same pattern does not combine them (606-10-25-21)",
+          "immaterial_in_context": false,
+          "po_ref": 2,
+          "not_in_po_reason": null
+        },
+        {
+          "ref": "P3",
+          "description": "Implementation services — data migration and configuration",
+          "source": "SOW §3.1–3.3",
+          "capable_of_distinct": "Yes",
+          "capable_basis": "Certified partners can perform comparable configuration (SOW §2.1)",
+          "distinct_in_context": "Yes",
+          "context_basis": "Does not modify the platform's code and the platform is usable before completion (SOW §3.3; 606-10-25-21(b))",
+          "immaterial_in_context": false,
+          "po_ref": 3,
+          "not_in_po_reason": null
+        },
+        {
+          "ref": "P4",
+          "description": "Training — two on-site sessions",
+          "source": "SOW §3.4",
+          "capable_of_distinct": "Yes",
+          "capable_basis": "Customer benefits from each session on its own",
+          "distinct_in_context": "Yes",
+          "context_basis": "Separately identifiable; not integrated with other promises",
+          "immaterial_in_context": false,
+          "po_ref": 4,
+          "not_in_po_reason": null
+        },
+        {
+          "ref": "P5",
+          "description": "Renewal option at 35% below then-current list price",
+          "source": "Order Form §4.1",
+          "capable_of_distinct": "Yes",
+          "capable_basis": "The option conveys a benefit the customer would not receive without entering into the contract (606-10-55-42)",
+          "distinct_in_context": "Yes",
+          "context_basis": "Material right accounted for as a separate PO (606-10-55-42 through 55-43)",
+          "immaterial_in_context": false,
+          "po_ref": 5,
+          "not_in_po_reason": null
+        },
+        {
+          "ref": "P6",
+          "description": "Standard updates and bug fixes to the hosted platform",
+          "source": "MSA §2.3",
+          "capable_of_distinct": "No",
+          "capable_basis": "Bluegill applies updates to its own hosted platform; the customer receives no software and cannot benefit from updates apart from access (MSA §2.1, §2.3; 606-10-25-19(a), 25-20)",
+          "distinct_in_context": "No",
+          "context_basis": "Updates keep the hosted service available as promised; they are part of the platform access in P1, not a separate service",
+          "immaterial_in_context": false,
+          "po_ref": 1,
+          "not_in_po_reason": null
+        }
+      ],
+      "performance_obligations": [
+        {
+          "po_number": 1,
+          "name": "Hosted platform access (including updates)",
+          "classification": "Identified",
+          "promise_refs": [
+            "P1",
+            "P6"
+          ],
+          "is_material_right": false,
+          "series": "Yes",
+          "pattern": "Over time",
+          "progress_method": "Time elapsed",
+          "measure_of_progress": "Time elapsed (ratable) — stand-ready access over the term",
+          "period_start": "2027-01-01",
+          "period_start_driver": "Access credentials provisioned (Order Form §1.2 — on or before the effective date)",
+          "period_end": "2028-12-31",
+          "period_end_driver": "End of the subscription term (Order Form §1.2)",
+          "status": "Conditional",
+          "occurrences": 1,
+          "priced_periods": 1,
+          "occurrence_note": "",
+          "contract_unit": "",
+          "ssp": null,
+          "ssp_source": null,
+          "source_citation": "Order Form §1.2, §1.3, §2.1, §3.1; MSA §2",
+          "precedera_note": "Order Form §2.1 states a list price of $150,000 per contract year for platform access including premium support, covering PO 1 and PO 2. A stated price is evidence, not a validated SSP; the split between PO 1 and PO 2 is part of open item O1.",
+          "assumption_refs": [
+            "A4"
+          ],
+          "over_time_test": {
+            "a_simultaneous": {
+              "conclusion": "Yes",
+              "basis": "Stand-ready access is consumed as it is provided; another entity would not need to re-perform work to date (606-10-55-5, 55-6)"
+            },
+            "b_asset_controlled": {
+              "conclusion": "No",
+              "basis": "No asset is created that the customer controls"
+            },
+            "c_no_alt_use_and_right_to_payment": {
+              "conclusion": "n/a",
+              "basis": "Not needed — (a) met"
+            }
+          },
+          "ssp_package": null
+        },
+        {
+          "po_number": 2,
+          "name": "Premium support",
+          "classification": "Identified",
+          "promise_refs": [
+            "P2"
+          ],
+          "is_material_right": false,
+          "series": "Yes",
+          "pattern": "Over time",
+          "progress_method": "Time elapsed",
+          "measure_of_progress": "Time elapsed (ratable) — stand-ready support over the term",
+          "period_start": "2027-01-01",
+          "period_start_driver": "Support becomes available with platform access (Order Form §1.3)",
+          "period_end": "2028-12-31",
+          "period_end_driver": "End of the subscription term (Order Form §1.2)",
+          "status": "Conditional",
+          "occurrences": 1,
+          "priced_periods": 1,
+          "occurrence_note": "",
+          "contract_unit": "",
+          "ssp": null,
+          "ssp_source": null,
+          "source_citation": "Order Form §1.3, §2.1",
+          "precedera_note": "Order Form §2.1 states a list price of $150,000 per contract year for platform access including premium support, covering PO 1 and PO 2. A stated price is evidence, not a validated SSP; the split between PO 1 and PO 2 is part of open item O1.",
+          "assumption_refs": [
+            "A4"
+          ],
+          "over_time_test": {
+            "a_simultaneous": {
+              "conclusion": "Yes",
+              "basis": "Stand-ready support is consumed as it is provided (606-10-55-5, 55-6)"
+            },
+            "b_asset_controlled": {
+              "conclusion": "No",
+              "basis": "No asset is created that the customer controls"
+            },
+            "c_no_alt_use_and_right_to_payment": {
+              "conclusion": "n/a",
+              "basis": "Not needed: (a) met"
+            }
+          },
+          "ssp_package": null
+        },
+        {
+          "po_number": 3,
+          "name": "Implementation services",
+          "classification": "Identified",
+          "promise_refs": [
+            "P3"
+          ],
+          "is_material_right": false,
+          "series": "No",
+          "pattern": "Over time",
+          "progress_method": "Input",
+          "measure_of_progress": "Input method — hours incurred against the estimated 240 hours (606-10-55-20)",
+          "period_start": "2027-01-04",
+          "period_start_driver": "Kickoff meeting in the first week of January 2027 (SOW §4.1)",
+          "period_end": "2027-03-31",
+          "period_end_driver": "Scheduled completion (SOW §4.1); true-up to actual",
+          "status": "Conditional",
+          "occurrences": 1,
+          "priced_periods": 1,
+          "occurrence_note": "",
+          "contract_unit": "",
+          "ssp": null,
+          "ssp_source": null,
+          "source_citation": "SOW §3–5",
+          "precedera_note": "No standalone price stated in the bundle.",
+          "assumption_refs": [
+            "A5"
+          ],
+          "over_time_test": {
+            "a_simultaneous": {
+              "conclusion": "No",
+              "basis": "Configuration work to date has value to the customer mainly on completion"
+            },
+            "b_asset_controlled": {
+              "conclusion": "No",
+              "basis": "Configuration sits in the Bluegill-hosted environment, not an asset Northwind controls"
+            },
+            "c_no_alt_use_and_right_to_payment": {
+              "conclusion": "Yes / Yes",
+              "basis": "Customer-specific configuration has no alternative use (606-10-25-28); SOW §5.3 entitles Bluegill to fees for hours performed plus a reasonable margin on termination (606-10-25-29, 55-11)"
+            }
+          },
+          "ssp_package": null
+        },
+        {
+          "po_number": 4,
+          "name": "Training",
+          "classification": "Identified",
+          "promise_refs": [
+            "P4"
+          ],
+          "is_material_right": false,
+          "series": "No",
+          "pattern": "Point in time",
+          "progress_method": "Not applicable",
+          "measure_of_progress": "n/a: point in time, when the second session is delivered",
+          "period_start": "2027-02-16",
+          "period_start_driver": "Session delivered and attended (SOW §4.2)",
+          "period_end": "2027-02-16",
+          "period_end_driver": "Final session delivered (SOW §4.2)",
+          "status": "Supported",
+          "occurrences": 1,
+          "priced_periods": 1,
+          "occurrence_note": "",
+          "contract_unit": "",
+          "ssp": null,
+          "ssp_source": null,
+          "source_citation": "SOW §3.4, §4.2, §5.2",
+          "precedera_note": "No standalone price stated in the bundle.",
+          "assumption_refs": [],
+          "over_time_test": {
+            "a_simultaneous": {
+              "conclusion": "No",
+              "basis": "Discrete sessions; benefit transfers on delivery"
+            },
+            "b_asset_controlled": {
+              "conclusion": "No",
+              "basis": "n/a"
+            },
+            "c_no_alt_use_and_right_to_payment": {
+              "conclusion": "No",
+              "basis": "Sessions could be delivered to other customers; no right to payment before delivery (SOW §5.2)"
+            }
+          },
+          "ssp_package": null
+        },
+        {
+          "po_number": 5,
+          "name": "Material right — renewal discount",
+          "classification": "Provisional",
+          "promise_refs": [
+            "P5"
+          ],
+          "is_material_right": true,
+          "series": "No",
+          "pattern": "Material right",
+          "progress_method": "Not applicable",
+          "measure_of_progress": "n/a: recognized as the renewal services transfer if exercised, or at expiry (606-10-55-42, 55-44)",
+          "period_start": null,
+          "period_start_driver": "If renewed: as the renewal-term services transfer, from January 1, 2029 (Order Form §4.1). If not: at expiry",
+          "period_end": null,
+          "period_end_driver": "If renewed: end of the 12-month renewal term. If not: option expiry on December 31, 2028 (Order Form §4.1)",
+          "status": "Conditional",
+          "occurrences": 1,
+          "priced_periods": 1,
+          "occurrence_note": "",
+          "contract_unit": "",
+          "ssp": null,
+          "ssp_source": null,
+          "source_citation": "Order Form §4.1",
+          "precedera_note": "SSP of the option to be estimated from the incremental discount and the likelihood of renewal (606-10-55-44), or by the renewal alternative in 55-45; neither is in the bundle.",
+          "assumption_refs": [
+            "A3"
+          ],
+          "over_time_test": {
+            "a_simultaneous": {
+              "conclusion": "n/a",
+              "basis": "Material right: assessed under 55-42, not 25-27"
+            },
+            "b_asset_controlled": {
+              "conclusion": "n/a",
+              "basis": "Material right: assessed under 55-42, not 25-27"
+            },
+            "c_no_alt_use_and_right_to_payment": {
+              "conclusion": "n/a",
+              "basis": "Material right: assessed under 55-42, not 25-27"
+            }
+          },
+          "ssp_package": null
+        }
+      ],
+      "transaction_price": {
+        "components": [
+          {
+            "component": "Fixed consideration — subscription",
+            "type": "fixed",
+            "amount": 240000,
+            "rate": null,
+            "included_in_total": true,
+            "constraint": "n/a",
+            "status": "Supported",
+            "basis": "Order Form §3.1: $120,000 per contract year × 2 contract years",
+            "precedera_note": "",
+            "assumption_ref": null
+          },
+          {
+            "component": "Fixed consideration — implementation",
+            "type": "fixed",
+            "amount": 30000,
+            "rate": null,
+            "included_in_total": true,
+            "constraint": "n/a",
+            "status": "Supported",
+            "basis": "SOW §5.1: fixed fee",
+            "precedera_note": "",
+            "assumption_ref": null
+          },
+          {
+            "component": "Fixed consideration — training",
+            "type": "fixed",
+            "amount": 5000,
+            "rate": null,
+            "included_in_total": true,
+            "constraint": "n/a",
+            "status": "Supported",
+            "basis": "SOW §5.2: two on-site sessions",
+            "precedera_note": "",
+            "assumption_ref": null
+          },
+          {
+            "component": "Variable consideration — usage overage",
+            "type": "variable",
+            "amount": null,
+            "rate": "$0.10 per API call above 5 million calls in a calendar month",
+            "included_in_total": false,
+            "constraint": "Allocated to distinct periods (32-40)",
+            "status": "Conditional",
+            "basis": "Order Form §3.2: $0.10 per API call above 5 million calls in a calendar month, billed monthly in arrears. The fee relates specifically to the month in which the usage occurs and is allocated entirely to that month (606-10-32-40), so it is recognized as the usage occurs and is not estimated at inception.",
+            "precedera_note": "606-10-32-39 through 32-41; the stand-ready access is a series of distinct monthly periods (606-10-25-14(b)).",
+            "assumption_ref": "A2"
+          }
+        ],
+        "asc606_share_established": true,
+        "status": "Determined",
+        "total_note": "Excludes usage overage, which is allocated to the month of usage (606-10-32-40). No noncash consideration or consideration payable to the customer was found.",
+        "contract_consideration": [],
+        "allocation": {
+          "approach": "Pending: standalone selling prices needed",
+          "basis": "Five performance obligations. The order form states one list price for platform access with premium support (PO 1 and PO 2 together), which is evidence but not a validated SSP; no prices are stated for implementation, training or the material right. The $275,000 of fixed consideration is allocated on relative SSPs once they are determined (606-10-32-28 through 32-35). Usage overage is outside that allocation (606-10-32-40)."
+        }
+      },
+      "other": {
+        "principal_agent": {
+          "conclusion": "Bluegill (the vendor) is principal for all POs",
+          "status": "Supported",
+          "basis": "Bluegill hosts and operates the platform and performs the services itself (MSA §2.2; SOW §3); no third-party goods or services are resold (606-10-55-37A)"
+        },
+        "material_right": {
+          "identified": true,
+          "status": "Conditional",
+          "basis": "Renewal at 35% below then-current list price (Order Form §4.1) is a discount incremental to the 20% discount in the initial term (Order Form §2.1), so it is a material right. Its consideration is recognized as the renewal services transfer if Northwind renews, or at expiry on December 31, 2028 (606-10-55-42 through 55-45).",
+          "assumption_ref": "A3"
+        },
+        "financing": {
+          "conclusion": "No significant financing component",
+          "status": "Supported",
+          "basis": "Subscription and support fees are billed annually in advance, so the period between payment and transfer for each contract year is one year or less (606-10-32-18); implementation is billed monthly as performed and training on completion. Consideration allocated to the renewal option is paid in the initial term, but when it transfers is at the customer's discretion (606-10-32-17(a))."
+        },
+        "contract_costs_340_40": {
+          "conclusion": "Not assessed",
+          "basis": "No commission plan or fulfillment-cost information in the bundle",
+          "open_item_ref": "O2"
+        },
+        "contract_balances": {
+          "conclusion": "Contract liability",
+          "basis": "$120,000 billed January 1 of each contract year ahead of ratable recognition; present as a contract liability (606-10-45-2)"
+        },
+        "practical_expedients": "606-10-32-18 (financing) for the annual billings; right-to-invoice expedient (606-10-55-18) not applied to the fixed-fee services."
+      },
+      "assumptions": [
+        {
+          "ref": "A1",
+          "text": "Collectibility is probable: no credit information is in the bundle and nothing cuts against it (payment terms are standard)",
+          "affects": "Step 1(e); existence of a contract",
+          "resolve_by": "Confirm the customer credit assessment or payment history"
+        },
+        {
+          "ref": "A2",
+          "text": "The $0.10 per-call overage rate is consistent with Bluegill's standard price for additional API volume, so allocating overage fees entirely to the month of usage meets the allocation objective (606-10-32-40(b))",
+          "affects": "Transaction price; allocation of variable consideration",
+          "resolve_by": "Compare the overage rate with standard pricing for additional API volume"
+        },
+        {
+          "ref": "A3",
+          "text": "The 35% renewal discount exceeds the discounts typically given to this class of customer, so the option is a material right",
+          "affects": "PO 5 existence; allocation to all POs",
+          "resolve_by": "Compare with standard renewal pricing and discount history"
+        },
+        {
+          "ref": "A4",
+          "text": "Access is provisioned on the effective date (Order Form §1.2 says 'on or before'), so recognition for PO 1 and PO 2 begins 1/1/2027",
+          "affects": "PO 1 and PO 2 period start",
+          "resolve_by": "Confirm the credential issuance date"
+        },
+        {
+          "ref": "A5",
+          "text": "Kickoff occurs on January 4, 2027, and the 240-hour estimate (SOW §4.1) is a reasonable basis for the input measure",
+          "affects": "PO 3 period start and progress",
+          "resolve_by": "Confirm the kickoff date; replace the estimate with the project estimate at completion at each close"
+        }
+      ],
+      "open_items": [
+        {
+          "ref": "O1",
+          "text": "Determine SSPs for all five POs: validate the $150,000 annual list price for platform access with premium support (Order Form §2.1) and split it between PO 1 and PO 2, and determine SSPs for implementation, training and the renewal option (incremental discount and likelihood of renewal, or the 55-45 alternative). Allocation stays pending until then",
+          "affects": "Allocation of the transaction price",
+          "action": "Pull the price list and standalone sales history",
+          "priority": "Material judgment",
+          "missing_document": "",
+          "alternative_outcome": "the allocation between the obligations changes, moving revenue between the subscription period, go-live and the training date"
+        },
+        {
+          "ref": "O2",
+          "text": "Sales commission on this contract is not in the bundle, so ASC 340-40 capitalization was not assessed",
+          "affects": "Contract costs",
+          "action": "Obtain the commission plan and amounts",
+          "priority": "Confirmation",
+          "missing_document": "",
+          "alternative_outcome": ""
+        },
+        {
+          "ref": "O3",
+          "text": "Confirm no other orders with this customer were executed near the same time that should be combined (606-10-25-9)",
+          "affects": "Step 1 combination",
+          "action": "Check CRM and order history",
+          "priority": "Confirmation",
+          "missing_document": "",
+          "alternative_outcome": ""
+        },
+        {
+          "ref": "O4",
+          "text": "Order Form §1.2 says credentials are provisioned on or before the effective date; confirm the actual provisioning date (see A4)",
+          "affects": "PO 1 and PO 2 period start",
+          "action": "Confirm with the implementation team",
+          "priority": "Confirmation",
+          "missing_document": "",
+          "alternative_outcome": ""
+        }
+      ],
+      "library_references": [],
+      "evidence_quotes": [
+        {
+          "ref": "P1",
+          "document": "Northwind_MSA.pdf",
+          "quote": "Bluegill hosts and operates the Subscription Services and remains responsible for the environment, security and availability of the platform."
+        },
+        {
+          "ref": "P2",
+          "document": "Northwind_Order_Form_1.pdf",
+          "quote": "Premium support: 24x7 support with a named customer success manager for the subscription term, included in the subscription fee."
+        },
+        {
+          "ref": "P3",
+          "document": "Northwind_Implementation_SOW.docx",
+          "quote": "Configuration of dashboards, user roles and data connectors in Customer's tenant of the Subscription Services."
+        },
+        {
+          "ref": "P4",
+          "document": "Northwind_Implementation_SOW.docx",
+          "quote": "Training: two on-site training sessions for up to twenty Customer users each, delivered on dates the parties agree."
+        },
+        {
+          "ref": "P5",
+          "document": "Northwind_Order_Form_1.pdf",
+          "quote": "Customer may renew the Subscription Services for one additional twelve (12) month term at a price 35% below Bluegill's then-current list price"
+        },
+        {
+          "ref": "P6",
+          "document": "Northwind_MSA.pdf",
+          "quote": "Bluegill will provide standard updates and bug fixes to the Subscription Services as part of the Subscription Services at no additional charge."
+        },
+        {
+          "ref": "PO1 start",
+          "document": "Northwind_Order_Form_1.pdf",
+          "quote": "Bluegill will provision access credentials on or before the effective date."
+        },
+        {
+          "ref": "PO1 end",
+          "document": "Northwind_Order_Form_1.pdf",
+          "quote": "twenty-four (24) months beginning on the effective date of January 1, 2027 and ending on December 31, 2028."
+        },
+        {
+          "ref": "PO2 start",
+          "document": "Northwind_Order_Form_1.pdf",
+          "quote": "Premium support: 24x7 support with a named customer success manager for the subscription term, included in the subscription fee."
+        },
+        {
+          "ref": "PO2 end",
+          "document": "Northwind_Order_Form_1.pdf",
+          "quote": "twenty-four (24) months beginning on the effective date of January 1, 2027 and ending on December 31, 2028."
+        },
+        {
+          "ref": "PO3 start",
+          "document": "Northwind_Implementation_SOW.docx",
+          "quote": "Implementation will begin with a kickoff meeting in the first week of January 2027"
+        },
+        {
+          "ref": "PO3 end",
+          "document": "Northwind_Implementation_SOW.docx",
+          "quote": "is scheduled for completion by March 31, 2027."
+        },
+        {
+          "ref": "PO4 start",
+          "document": "Northwind_Implementation_SOW.docx",
+          "quote": "Training sessions are planned for February 15, 2027 and February 16, 2027."
+        },
+        {
+          "ref": "PO4 end",
+          "document": "Northwind_Implementation_SOW.docx",
+          "quote": "Training sessions are planned for February 15, 2027 and February 16, 2027."
+        },
+        {
+          "ref": "PO5 start",
+          "document": "Northwind_Order_Form_1.pdf",
+          "quote": "If Customer does not give notice, this option expires on December 31, 2028."
+        },
+        {
+          "ref": "PO5 end",
+          "document": "Northwind_Order_Form_1.pdf",
+          "quote": "If Customer does not give notice, this option expires on December 31, 2028."
+        },
+        {
+          "ref": "TP: Fixed consideration — subscription",
+          "document": "Northwind_Order_Form_1.pdf",
+          "quote": "Subscription fee: $120,000 per contract year, billed annually in advance on January 1 of each contract year, net 30."
+        },
+        {
+          "ref": "TP: Fixed consideration — implementation",
+          "document": "Northwind_Implementation_SOW.docx",
+          "quote": "Implementation fee: $30,000, fixed, billed monthly as the services are performed in proportion to hours incurred."
+        },
+        {
+          "ref": "TP: Fixed consideration — training",
+          "document": "Northwind_Implementation_SOW.docx",
+          "quote": "Training fee: $5,000 for the two sessions, billed on completion of the second session."
+        },
+        {
+          "ref": "TP: Variable consideration — usage overage",
+          "document": "Northwind_Order_Form_1.pdf",
+          "quote": "Usage overage: $0.10 per API call above 5 million calls in a calendar month, billed monthly in arrears."
+        },
+        {
+          "ref": "Material right",
+          "document": "Northwind_Order_Form_1.pdf",
+          "quote": "at a price 35% below Bluegill's then-current list price"
+        },
+        {
+          "ref": "Step 1(a)",
+          "document": "Northwind_MSA.pdf",
+          "quote": "IN WITNESS WHEREOF, the parties have executed this Agreement as of December 15, 2026."
+        },
+        {
+          "ref": "Step 1(b)",
+          "document": "Northwind_MSA.pdf",
+          "quote": "Bluegill grants Customer a non-exclusive, non-transferable right to access and use the Subscription Services"
+        },
+        {
+          "ref": "Step 1(c)",
+          "document": "Northwind_MSA.pdf",
+          "quote": "invoices are due net thirty (30) days from the invoice date."
+        }
+      ]
+    },
+    "executive_summary": "The Master Subscription Agreement, Order Form #1 and the Implementation SOW were executed within three days with the same customer, and the SOW states it is priced together with the order form, so they are treated as a single contract, wholly within ASC 606. The transaction price is $275,000: $240,000 of subscription fees for two contract years, a $30,000 fixed implementation fee and a $5,000 training fee. Usage overage at $0.10 per API call above five million calls a month is not estimated at inception; it is allocated to the month in which the usage occurs, on the assumption that the overage rate reflects Bluegill's standard pricing. Hosted platform access, including routine updates, and premium support are separate stand-ready obligations, each recognized ratably over the 24-month term from January 1, 2027, when access credentials are provisioned. Implementation services are distinct because they do not modify the platform; they are recognized over time on hours incurred from the January 2027 kickoff to scheduled completion on March 31, 2027. Training is recognized when the second session is delivered on February 16, 2027. The renewal option at 35% below list is a material right: its allocated consideration is recognized over the renewal term if Northwind renews, or when the option expires on December 31, 2028. Allocation is pending: the order form's list price covers platform access and premium support together and is not a validated standalone selling price, and no prices are stated for the other obligations. Collectibility, the material-right threshold, the overage allocation, the provisioning date and the implementation schedule rest on disclosed assumptions.",
+    "quote_checks": [
+      {
+        "ref": "P1",
+        "document": "Northwind_MSA.pdf",
+        "quote": "Bluegill hosts and operates the Subscription Services and remains responsible for the environment, security and availability of the platform.",
+        "status": "verified",
+        "location": "p. 1",
+        "matchedDocument": "Northwind_MSA.pdf"
+      },
+      {
+        "ref": "P2",
+        "document": "Northwind_Order_Form_1.pdf",
+        "quote": "Premium support: 24x7 support with a named customer success manager for the subscription term, included in the subscription fee.",
+        "status": "verified",
+        "location": "p. 1",
+        "matchedDocument": "Northwind_Order_Form_1.pdf"
+      },
+      {
+        "ref": "P3",
+        "document": "Northwind_Implementation_SOW.docx",
+        "quote": "Configuration of dashboards, user roles and data connectors in Customer's tenant of the Subscription Services.",
+        "status": "verified",
+        "location": "3. Services and Deliverables, 3.2",
+        "matchedDocument": "Northwind_Implementation_SOW.docx"
+      },
+      {
+        "ref": "P4",
+        "document": "Northwind_Implementation_SOW.docx",
+        "quote": "Training: two on-site training sessions for up to twenty Customer users each, delivered on dates the parties agree.",
+        "status": "verified",
+        "location": "3. Services and Deliverables, 3.4",
+        "matchedDocument": "Northwind_Implementation_SOW.docx"
+      },
+      {
+        "ref": "P5",
+        "document": "Northwind_Order_Form_1.pdf",
+        "quote": "Customer may renew the Subscription Services for one additional twelve (12) month term at a price 35% below Bluegill's then-current list price",
+        "status": "verified",
+        "location": "p. 2",
+        "matchedDocument": "Northwind_Order_Form_1.pdf"
+      },
+      {
+        "ref": "P6",
+        "document": "Northwind_MSA.pdf",
+        "quote": "Bluegill will provide standard updates and bug fixes to the Subscription Services as part of the Subscription Services at no additional charge.",
+        "status": "verified",
+        "location": "p. 1",
+        "matchedDocument": "Northwind_MSA.pdf"
+      },
+      {
+        "ref": "PO1 start",
+        "document": "Northwind_Order_Form_1.pdf",
+        "quote": "Bluegill will provision access credentials on or before the effective date.",
+        "status": "verified",
+        "location": "p. 1",
+        "matchedDocument": "Northwind_Order_Form_1.pdf"
+      },
+      {
+        "ref": "PO1 end",
+        "document": "Northwind_Order_Form_1.pdf",
+        "quote": "twenty-four (24) months beginning on the effective date of January 1, 2027 and ending on December 31, 2028.",
+        "status": "verified",
+        "location": "p. 1",
+        "matchedDocument": "Northwind_Order_Form_1.pdf"
+      },
+      {
+        "ref": "PO2 start",
+        "document": "Northwind_Order_Form_1.pdf",
+        "quote": "Premium support: 24x7 support with a named customer success manager for the subscription term, included in the subscription fee.",
+        "status": "verified",
+        "location": "p. 1",
+        "matchedDocument": "Northwind_Order_Form_1.pdf"
+      },
+      {
+        "ref": "PO2 end",
+        "document": "Northwind_Order_Form_1.pdf",
+        "quote": "twenty-four (24) months beginning on the effective date of January 1, 2027 and ending on December 31, 2028.",
+        "status": "verified",
+        "location": "p. 1",
+        "matchedDocument": "Northwind_Order_Form_1.pdf"
+      },
+      {
+        "ref": "PO3 start",
+        "document": "Northwind_Implementation_SOW.docx",
+        "quote": "Implementation will begin with a kickoff meeting in the first week of January 2027",
+        "status": "verified",
+        "location": "4. Schedule, 4.1",
+        "matchedDocument": "Northwind_Implementation_SOW.docx"
+      },
+      {
+        "ref": "PO3 end",
+        "document": "Northwind_Implementation_SOW.docx",
+        "quote": "is scheduled for completion by March 31, 2027.",
+        "status": "verified",
+        "location": "4. Schedule, 4.1",
+        "matchedDocument": "Northwind_Implementation_SOW.docx"
+      },
+      {
+        "ref": "PO4 start",
+        "document": "Northwind_Implementation_SOW.docx",
+        "quote": "Training sessions are planned for February 15, 2027 and February 16, 2027.",
+        "status": "verified",
+        "location": "4. Schedule, 4.2",
+        "matchedDocument": "Northwind_Implementation_SOW.docx"
+      },
+      {
+        "ref": "PO4 end",
+        "document": "Northwind_Implementation_SOW.docx",
+        "quote": "Training sessions are planned for February 15, 2027 and February 16, 2027.",
+        "status": "verified",
+        "location": "4. Schedule, 4.2",
+        "matchedDocument": "Northwind_Implementation_SOW.docx"
+      },
+      {
+        "ref": "PO5 start",
+        "document": "Northwind_Order_Form_1.pdf",
+        "quote": "If Customer does not give notice, this option expires on December 31, 2028.",
+        "status": "verified",
+        "location": "p. 2",
+        "matchedDocument": "Northwind_Order_Form_1.pdf"
+      },
+      {
+        "ref": "PO5 end",
+        "document": "Northwind_Order_Form_1.pdf",
+        "quote": "If Customer does not give notice, this option expires on December 31, 2028.",
+        "status": "verified",
+        "location": "p. 2",
+        "matchedDocument": "Northwind_Order_Form_1.pdf"
+      },
+      {
+        "ref": "TP: Fixed consideration — subscription",
+        "document": "Northwind_Order_Form_1.pdf",
+        "quote": "Subscription fee: $120,000 per contract year, billed annually in advance on January 1 of each contract year, net 30.",
+        "status": "verified",
+        "location": "p. 2",
+        "matchedDocument": "Northwind_Order_Form_1.pdf"
+      },
+      {
+        "ref": "TP: Fixed consideration — implementation",
+        "document": "Northwind_Implementation_SOW.docx",
+        "quote": "Implementation fee: $30,000, fixed, billed monthly as the services are performed in proportion to hours incurred.",
+        "status": "verified",
+        "location": "5. Fees, 5.1",
+        "matchedDocument": "Northwind_Implementation_SOW.docx"
+      },
+      {
+        "ref": "TP: Fixed consideration — training",
+        "document": "Northwind_Implementation_SOW.docx",
+        "quote": "Training fee: $5,000 for the two sessions, billed on completion of the second session.",
+        "status": "verified",
+        "location": "5. Fees, 5.2",
+        "matchedDocument": "Northwind_Implementation_SOW.docx"
+      },
+      {
+        "ref": "TP: Variable consideration — usage overage",
+        "document": "Northwind_Order_Form_1.pdf",
+        "quote": "Usage overage: $0.10 per API call above 5 million calls in a calendar month, billed monthly in arrears.",
+        "status": "verified",
+        "location": "p. 2",
+        "matchedDocument": "Northwind_Order_Form_1.pdf"
+      },
+      {
+        "ref": "Material right",
+        "document": "Northwind_Order_Form_1.pdf",
+        "quote": "at a price 35% below Bluegill's then-current list price",
+        "status": "verified",
+        "location": "p. 2",
+        "matchedDocument": "Northwind_Order_Form_1.pdf"
+      },
+      {
+        "ref": "Step 1(a)",
+        "document": "Northwind_MSA.pdf",
+        "quote": "IN WITNESS WHEREOF, the parties have executed this Agreement as of December 15, 2026.",
+        "status": "verified",
+        "location": "p. 2",
+        "matchedDocument": "Northwind_MSA.pdf"
+      },
+      {
+        "ref": "Step 1(b)",
+        "document": "Northwind_MSA.pdf",
+        "quote": "Bluegill grants Customer a non-exclusive, non-transferable right to access and use the Subscription Services",
+        "status": "verified",
+        "location": "p. 1",
+        "matchedDocument": "Northwind_MSA.pdf"
+      },
+      {
+        "ref": "Step 1(c)",
+        "document": "Northwind_MSA.pdf",
+        "quote": "invoices are due net thirty (30) days from the invoice date.",
+        "status": "verified",
+        "location": "p. 2",
+        "matchedDocument": "Northwind_MSA.pdf"
+      }
+    ],
+    "review": {
+      "status": "no_findings",
+      "revised": false,
+      "report": "Sample run: prepared by hand for demonstration; no model was called."
+    },
+    "guidance": {
+      "used": false,
+      "status": "off",
+      "searches": 0,
+      "fetch_calls": 0,
+      "entries_fetched": 0,
+      "coverage_report": ""
+    },
+    "checks": [],
+    "notes": [
+      "Sample run built from a fictional contract bundle. No model calls."
+    ]
+  }
+}
