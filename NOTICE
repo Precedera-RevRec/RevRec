@@ -1,0 +1,14 @@
+Precedera RevRec
+Copyright 2026 Precedera
+
+This product includes software developed by Precedera and contributors, licensed under the
+Apache License, Version 2.0 (see LICENSE).
+
+Third-party components are distributed under their own licenses, listed in each package's
+license file under node_modules/ in source form and in the packaged app's resources.
+
+The ChatGPT logo files in ui/assets/ (chatgpt-logo-black.svg, chatgpt-logo-white.svg) are
+OpenAI's, downloaded from the Sign in with ChatGPT documentation
+(https://developers.openai.com/assets/siwc/sign-in-buttons/) and used on the "Continue with
+ChatGPT" button as those guidelines direct. ChatGPT and its logo are trademarks of OpenAI; they
+are not covered by this project's license.

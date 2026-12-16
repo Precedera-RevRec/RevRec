@@ -1,0 +1,21 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "types": [
+      "node"
+    ],
+    "lib": [
+      "ES2023",
+      "DOM"
+    ]
+  },
+  "include": [
+    "engine",
+    "providers",
+    "knowledge",
+    "auth",
+    "history",
+    "ipc",
+    "electron.vite.config.ts"
+  ]
+}

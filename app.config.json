@@ -1,0 +1,13 @@
+{
+  "$comment": "Links the app opens. The privacy policy must match the app's actual behavior.",
+  "privacyPolicyUrl": "https://precedera.com/privacy",
+  "supportUrl": "https://precedera.com/support",
+  "reportProblemUrl": "https://github.com/Precedera-RevRec/RevRec/issues/new",
+  "sourceUrl": "https://github.com/Precedera-RevRec/RevRec",
+  "chatgptUsageUrl": "https://chatgpt.com/settings/usage",
+  "chatgptSettingsUrl": "https://chatgpt.com/settings/security?view=linked-apps",
+  "precederaAccountUrl": "https://mcp.precedera.com/account",
+  "precederaPurchaseUrl": "https://mcp.precedera.com/account?intent=block",
+  "$precederaClientIdComment": "Precedera's WorkOS Connect OAuth application for this app (public, PKCE, redirect http://127.0.0.1/callback). A public client ID, not a secret. Leave empty to register dynamically instead.",
+  "precederaClientId": "client_01M8WGRVXS5T3Z314E11252QPG"
+}

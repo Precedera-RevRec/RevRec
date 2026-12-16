@@ -1,0 +1,33 @@
+{
+  "$comment": "Provider and model pairs tested with this app's prompts. The app labels these \"Tested\" and shows a non-blocking notice for every other pair. provider is one of: openai-api-key, chatgpt-plan, anthropic, gemini, openai-compatible.",
+  "tested": [
+    {
+      "provider": "chatgpt-plan",
+      "model": "gpt-6.2-sol"
+    },
+    {
+      "provider": "chatgpt-plan",
+      "model": "gpt-6.3-astra"
+    },
+    {
+      "provider": "chatgpt-plan",
+      "model": "gpt-6.1-terra"
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-opus-5-5"
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-fable-5-2"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-neon"
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-carbon"
+    }
+  ]
+}
